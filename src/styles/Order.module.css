@@ -1,0 +1,51 @@
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .heading {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+  }
+  
+  .orderCard {
+    min-width: 400px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .orderDate {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  
+  .orderTable {
+    width: 100%;
+    
+    border-collapse: collapse;
+  }
+  
+  .orderTable th,
+  .orderTable td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .orderTable th {
+    background-color: #f4f4f4;
+  }
+  
+  .totalRow td {
+    background-color: #f9f9f9;
+    font-size: 1.1rem;
+  }
+  

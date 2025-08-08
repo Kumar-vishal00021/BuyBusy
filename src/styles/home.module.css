@@ -1,0 +1,45 @@
+.homeContainer {
+    width: 100%;
+    box-sizing: border-box;
+}
+.header {
+    width: 30%;
+    margin: auto;
+}
+.searchBar {
+    background: #f4f6f8 !important;
+    border: 1px solid #7064e5;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: #7064e5 !important;
+    font-size: 1.2em;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 1em 0 !important;
+    outline: none;
+    padding: 12px;
+    width: 100%;
+}
+.filter {
+    width: 15%;
+    position: fixed;
+    left: 0%;
+    top: 15%;
+    background-color: #F0F0FC;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.filterCategory {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 10px;
+}
+.products {
+    position: relative;
+    width: 85%;
+    box-sizing: border-box;
+    left: 17%;
+}

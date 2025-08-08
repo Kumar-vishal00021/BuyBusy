@@ -1,0 +1,41 @@
+.navMenu {
+    height: 10vh;
+    width: 100%;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+  }
+  
+  .navLinks {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  
+  .navLinks a {
+    text-decoration: none;
+  }
+  
+  .navLinksItem {
+    display: flex;
+    align-items: center;
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: 500;
+    gap: 0.5rem;
+    transition: color 0.2s ease;
+  }
+  
+  .navLinksItem:hover {
+    color: #007bff;
+  }
+  
+  .iconStyle {
+    height: 30px;
+    width: 30px;
+  }
+
